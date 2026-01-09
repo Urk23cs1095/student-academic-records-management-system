@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Academic Records Management System</h1>
+        <div class="dashboard">
+            <p>Welcome to the Student Management Dashboard.</p>
+            <div class="actions">
+                <a href="{{ url_for('add_student') }}" class="btn">Add New Student</a>
+                <a href="{{ url_for('view_students') }}" class="btn">View All Records</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
